@@ -2,9 +2,19 @@
 ### Tecnologías a Usar
 *  Django
 *  Postgres 
-*  libreria  psycopf2
+*  libreria  psycopg2
 *  libreria virtualenv
-Base de Datos a modelar de ser el caso.
+
+1. Ingresamos a postgres
+´´´ bash
+sudo -i -u postgres
+psql
+´´´
+2. Creamos una base de datos con usuario(en caso de no tener crear con la primera sentencia)
+´´´ bash
+create user jcminga password='contraseña';
+psql -h localhost -U jcminga transporte_ec;
+´´´
 
 Desarrollo:
 Nota: Se debe tomanr en cuenta que debe ser creado dentro de un entorno virtual  
