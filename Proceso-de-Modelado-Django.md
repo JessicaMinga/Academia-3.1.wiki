@@ -18,7 +18,7 @@ ___
 
        `sudo apt-get install python-setuptools`
 
-       `sudo apt-get install postgresql-server-dev-9.x`    #Donde **x** puede cambiar dependiendo la versión instalada
+       `sudo apt-get install postgresql-server-dev-9.x`  Donde x puede cambiar dependiendo la versión instalada
        
    * Instalación de Virtualenv para la creación de entornos virtuales en Python.
 
