@@ -10,9 +10,9 @@ ___
 
 1. Ingresamos a postgres
 
-`sudo -i -u postgres`
+     `sudo -i -u postgres`
 
-`psql`
+     `psql`
 
 2. Creamos una base de datos con usuario(en caso de no tener crear con la primera sentencia)
 
