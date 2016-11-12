@@ -45,8 +45,7 @@ ___
 
 1. Ingresamos a postgres como superUsuario con el sudo:
 
-     `sudo -i -u postgres`   Librerá de postgres para python que 
-
+     `sudo -i -u postgres` 
      `psql`
 
 2. Creamos una base de datos con usuario(en caso de no tener crear con la primera sentencia)
