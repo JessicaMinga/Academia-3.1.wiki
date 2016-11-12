@@ -41,9 +41,9 @@ ___
 
 
 ***
-Tarea que realizamos para el proceso de modelado en Django.
+###Tarea que realizamos para el proceso de modelado en Django.
 
-1. Ingresamos a postgres como 
+1. Ingresamos a postgres como superUsuario con el sudo:
 
      `sudo -i -u postgres`   Librerá de postgres para python que 
 
