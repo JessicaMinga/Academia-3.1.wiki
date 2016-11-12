@@ -7,19 +7,51 @@ ___
 *  Librería virtualenv
 
 ***
+###Instalación de las Librerías y Programas a usar
+    * Instalación postgres
 
-1. Ingresamos a postgres
+       `sudo apt-get install postgresql`
+    
+    *  Instalación de Python
 
-     `sudo -i -u postgres`
+       `sudo apt-get install python-dev`
+
+       `sudo apt-get install python-setuptools`
+
+       `sudo apt-get install postgresql-server-dev-9.x`    #Donde **x** puede cambiar dependiendo la versión instalada
+       
+   * Instalación de Virtualenv para la creación de entornos virtuales en Python.
+
+       `sudo easy_install virtualenv`
+
+       `sudo pip install virtualenv`
+       
+        Creación de un entorno virtual, donde direccionCarpeta representa la carpeta en la que se creara el entorno, y nombreEntorno representa el nombre que se le da al entorno a crear.
+           
+         `virtualenv /direccionCarpeta/nombreEntorno`
+
+   * Instalación de la Librerías:     para su instalación se recomienda nunca instalarlas con sudo es decir superusuario
+
+         `pip install psycopg2`   Librería de postgres para python
+
+         `pip install django==1.8`      Instalación del framework web para trabajar en python
+
+
+***
+Tarea que realizamos para el proceso de modelado en Django.
+
+1. Ingresamos a postgres como 
+
+     `sudo -i -u postgres`   Librerá de postgres para python que 
 
      `psql`
 
 2. Creamos una base de datos con usuario(en caso de no tener crear con la primera sentencia)
+    `create user jcminga password='contraseña';`
 
-`create user jcminga password='contraseña';`
-`psql -h localhost -U jcminga transporte_ec;`
+    `psql -h localhost -U jcminga transporte_ec;`
 
-3. Fuera del postgres en la consola se debe ingresar a la direccion donde esta el archivo sql e importar la base sql con la siguiente sentencia
+3. Fuera del postgres en la consola se debe ingresar a la dirección donde esta el archivo sql e importar la base sql con la siguiente sentencia
 `psql -U jcminga -W -h localhost transito_ec<base-respaldo.sql`
 4.Luego ingresamos a el entorno con la siguiente sentencia
 `source /home/jessica/MisEntornos/entorno1/bin/activate`
