@@ -2,8 +2,10 @@
 ### Tecnologías a Usar
 *  Django
 *  Postgres 
-*  libreria  psycopg2
-*  libreria virtualenv
+*  Librería  psycopg2
+*  Librería virtualenv
+
+***
 
 1. Ingresamos a postgres
 
@@ -50,3 +52,7 @@ admin.site.register(Vehiculos)
 vamos a modificar en models.py de la aplicacion  con def para presentar los valores que se encuentras dentro de cada base de datos asi:
 def __unicode__ (self):
 	return "%s - %s - %s"% (self.placa, self.modelo, self.idtipov.nombretipov)
+
+***
+
+***
