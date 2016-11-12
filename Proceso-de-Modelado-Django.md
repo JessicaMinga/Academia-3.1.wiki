@@ -18,7 +18,8 @@ ___
 
        `sudo apt-get install python-setuptools`
 
-       `sudo apt-get install postgresql-server-dev-9.x`  Donde x puede cambiar dependiendo la versión instalada
+       `sudo apt-get install postgresql-server-dev-9.x`  
+      Donde x puede cambiar dependiendo la versión instalada
        
    * Instalación de Virtualenv para la creación de entornos virtuales en Python.
 
@@ -26,7 +27,9 @@ ___
 
        `sudo pip install virtualenv`
        
-        Creación de un entorno virtual, donde direccionCarpeta representa la carpeta en la que se creara el entorno, y nombreEntorno representa el nombre que se le da al entorno a crear.
+        Creación de un entorno virtual, donde direccionCarpeta representa la carpeta
+        en la que se creara el entorno, y nombreEntorno representa el nombre que se 
+        le da al entorno a crear.
            
          `virtualenv /direccionCarpeta/nombreEntorno`
 
