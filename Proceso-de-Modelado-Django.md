@@ -71,6 +71,7 @@ ___
      `source /home/jessica/MisEntornos/entorno1/bin/activate`
    
      ![](https://github.com/JessicaMinga/Academia-3.1/blob/master/Captura%20de%20pantalla%20de%202016-11-11%2009-00-55.png)
+
 5. Activado el entorno nos dirigimos a la dirección donde se va a crear el proyecto
   y ejecutamos la siguiente sentencia:
        ![](https://github.com/JessicaMinga/Academia-3.1/blob/master/15050454_1180392145373504_1093058603_n.png)
