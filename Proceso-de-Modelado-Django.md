@@ -155,7 +155,8 @@ DATABASES = {
 
      `python manage.py makemigrations autos` (vamos a crear los modelos para la aplicación autos)
 
-       ![](https://github.com/JessicaMinga/Academia-3.1/blob/master/15033819_1180392218706830_643124610_n.png)
+       ![](https://github.com/JessicaMinga/Academia-3.1/blob/master/makemigration.png)
+
       El makemigrations es el responsable de la creación de nuevas migraciones a 
       partir de los cambios que ha realizado en sus modelos.
 
