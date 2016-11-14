@@ -109,6 +109,10 @@ DATABASES = {
       `python manage.py inspectdb > mimodelo.py` (donde mimodelo.py sera un nombre asignado)
 
       ![](https://github.com/JessicaMinga/Academia-3.1/blob/master/15034194_1178521392227246_1568573337_o.png)
+
+      El inspectdb es una herramienta de Django que permite generar el código 
+      del modelo leyendo el diseño de las tablas de la base de datos.
+
 7. Luego ejecutamos la siguiente sentencia para migrar los datos a nuestra base 
 
       `python manage.py migrate`
