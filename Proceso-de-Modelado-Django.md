@@ -48,7 +48,7 @@ ___
      `sudo -i -u postgres` 
      `psql`
 
-![](https://github.com/JessicaMinga/Academia-3.1/blob/master/15050121_1180392135373505_1488604987_n.png)
+     ![](https://github.com/JessicaMinga/Academia-3.1/blob/master/15050121_1180392135373505_1488604987_n.png)
 
 2. Creamos una base de datos con nuestro usuario (en caso de no tener se lo 
    puede crear con la primera sentencia)
@@ -57,7 +57,7 @@ ___
 
     `psql -h localhost -U jcminga transporte_ec;`  creamos la base transporte_ec  
 
-
+     ![](https://github.com/JessicaMinga/Academia-3.1/blob/master/15050337_1180392155373503_1868009465_n.png)
 3. Salimos de postgres con `\q` y con `exit` y con el uso de `cd /dieccion` se debe 
   ingresar a la dirección donde esta el archivo sql e importar la base sql con la
   siguiente sentencia:
@@ -69,23 +69,33 @@ ___
 4. Luego ingresamos a un entorno ya antes creado, con la siguiente sentencia:
 
      `source /home/jessica/MisEntornos/entorno1/bin/activate`
-
+   
+     ![](https://github.com/JessicaMinga/Academia-3.1/blob/master/Captura%20de%20pantalla%20de%202016-11-11%2009-00-55.png)
 5. Activado el entorno nos dirigimos a la dirección donde se va a crear el proyecto
   y ejecutamos la siguiente sentencia:
+       ![](https://github.com/JessicaMinga/Academia-3.1/blob/master/15050454_1180392145373504_1093058603_n.png)
 
      `django-admin.py startproject transito_ec`   (creamos proyecto en DJango) 
-     
-      Captura del la creación en la dirección
-
+       
+      ![](https://github.com/JessicaMinga/Academia-3.1/blob/master/15086428_1180392182040167_223900109_n.png)
    Nos dirigimos dentro del proyecto creado en entorno1 y configuramos toda la base 
    cambiando en el settings.py con los siguientes datos(De acuerdo a la base a datos creados anteriormente) :
-   
-
+     ![](https://github.com/JessicaMinga/Academia-3.1/blob/master/15049673_1180392205373498_1096795980_n.png)   
+DATABASES = {
+    'default': {
+        'ENGINE': 'django.db.backends.postgresql_psycopg2',
+        'NAME': 'transitos_ec',
+	'USER':'jcminga',
+	'PASSWORD':'yekita19958',
+	'HOST':'127.0.0.1',
+	'PORT':'5432',
+    }
+}
 6. Luego para generar el modelo de la base de datos usamos la siguiente sentencia:
    
       `python manage.py inspectdb > mimodelo.py` (donde mimodelo.py sera un nombre asignado)
 
-
+      ![](https://github.com/JessicaMinga/Academia-3.1/blob/master/15034194_1178521392227246_1568573337_o.png)
 7. Luego ejecutamos la siguiente sentencia para migrar los datos a nuestra base 
 
       `python manage.py migrate`
@@ -93,15 +103,16 @@ ___
 8. Continuamos creando la aplicación con la siguiente sentencia.
 
       `python manage.py startapp autos`   aplicación con el nombre autos
-
-9. crear el modelado de la nueva aplicación (para ello copiamos las sentencias de mimodelo.py del proyecto a models.py de la aplicación sin las lineas del from.
+      ![](https://github.com/JessicaMinga/Academia-3.1/blob/master/15032594_1180392175373501_329853909_n.png)
+9. Crear el modelado de la nueva aplicación (para ello copiamos las sentencias de mimodelo.py del proyecto a models.py de la aplicación sin las lineas del from.
+      ![](https://github.com/JessicaMinga/Academia-3.1/blob/master/Captura%20de%20pantalla%20de%202016-11-13%2021-55-34.png)
 
 6. Luego procedemos a agregar el nombre de la app en el settings.py  del poryecto en la parte de INSTALLED_APPS = ( ponemos nombre de nuestra aplicación 'autos' 
-
+      ![](https://github.com/JessicaMinga/Academia-3.1/blob/master/Captura%20de%20pantalla%20de%202016-11-13%2021-57-38.png)
 7. Luego creamos el modelo en la aplicación autos con la siguiente sentencia:
 
      `python manage.py makemigrations autos` (vamos a crear los modelos para la aplicación autos)
-
+       ![](https://github.com/JessicaMinga/Academia-3.1/blob/master/15033819_1180392218706830_643124610_n.png)
 8. Actualizamos los cambios realizados con:
    
     ` python manage.py migrate`
@@ -112,25 +123,18 @@ ___
    hecho con modelado mediante la sentencia:
 
      `python manage.py createsuperuser`
-
+      ![](https://github.com/JessicaMinga/Academia-3.1/blob/master/15032573_1180392142040171_621552769_n.png)
 11. Ejecutamos la sentencia para levantar nuestro servidor
 
      `python manage.py runserver`
-
+     ![](https://github.com/JessicaMinga/Academia-3.1/blob/master/15033550_1180392198706832_1612918762_n.png)
     En el navegador agregamos `/admin`  como se muestra a continuación 
     http://127.0.0.1:8000/admin) corremos la aplicación 
 
 12. Luego para que podamos disponer de los datos vamos a agregar a las clases en el admin.py
    que se encuentra dentro de la aplicación autos lo siguiente.
    
-  
-from autos.models import *
-admin.site.register(Clasevehiculo)
-admin.site.register(Combustibles)
-admin.site.register(Provincias)
-admin.site.register(Tipovehiculo)
-admin.site.register(Vehiculos)
-Guardamos los cambios 
+    ![](https://github.com/JessicaMinga/Academia-3.1/blob/master/15057990_1180392128706839_1708689045_n.png)
 
 13. Luego levantamos nuevamente el servicio
    
@@ -138,8 +142,7 @@ Guardamos los cambios
 
 Y procedemos a modificar en models.py de la aplicación, agregando un def para presentar los valores que se encuentras dentro de cada base de datos así:
 
-def __unicode__ (self):
-	return "%s - %s - %s"% (self.placa, self.modelo, self.idtipov.nombretipov)
+    ![](https://github.com/JessicaMinga/Academia-3.1/blob/master/Captura%20de%20pantalla%20de%202016-11-13%2022-03-10.png)
 
 ***
 
