@@ -172,6 +172,8 @@ DATABASES = {
 13. Luego levantamos nuevamente el servicio
    
        `python manage.py runserver`
+       
+        El runserver inicia un servidor web de desarrollo de peso ligero en la máquina local.
 
 Y procedemos a modificar en models.py de la aplicación, agregando un def para presentar los valores que se encuentras dentro de cada base de datos así:
 
