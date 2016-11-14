@@ -26,6 +26,10 @@ ___
        `sudo easy_install virtualenv`
 
        `sudo pip install virtualenv`
+        
+        Tanto easy_install y PIP son los gestores de paquetes de Python, 
+        que hacen que sea mucho más fácil de instalar y actualizar los 
+        paquetes de Python (y dependencias de paquetes)
        
         Creación de un entorno virtual, donde direccionCarpeta representa la carpeta
         en la que se creara el entorno, y nombreEntorno representa el nombre que se 
@@ -116,11 +120,15 @@ DATABASES = {
 7. Luego ejecutamos la siguiente sentencia para migrar los datos a nuestra base 
 
       `python manage.py migrate`
+       
+       El migrate es el encargado de aplicar las migraciones.
 
 8. Continuamos creando la aplicación con la siguiente sentencia.
 
       `python manage.py startapp autos`   aplicación con el nombre autos
+
       ![](https://github.com/JessicaMinga/Academia-3.1/blob/master/15032594_1180392175373501_329853909_n.png)
+
 9. Crear el modelado de la nueva aplicación (para ello copiamos las sentencias de mimodelo.py del proyecto a models.py de la aplicación sin las lineas del from.
       ![](https://github.com/JessicaMinga/Academia-3.1/blob/master/Captura%20de%20pantalla%20de%202016-11-13%2021-55-34.png)
 
@@ -129,7 +137,11 @@ DATABASES = {
 7. Luego creamos el modelo en la aplicación autos con la siguiente sentencia:
 
      `python manage.py makemigrations autos` (vamos a crear los modelos para la aplicación autos)
+
        ![](https://github.com/JessicaMinga/Academia-3.1/blob/master/15033819_1180392218706830_643124610_n.png)
+      El makemigrations es el responsable de la creación de nuevas migraciones a 
+      partir de los cambios que ha realizado en sus modelos.
+
 8. Actualizamos los cambios realizados con:
    
     ` python manage.py migrate`
