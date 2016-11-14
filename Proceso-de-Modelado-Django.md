@@ -173,11 +173,15 @@ DATABASES = {
    hecho con modelado mediante la sentencia:
 
      `python manage.py createsuperuser`
+
       ![](https://github.com/JessicaMinga/Academia-3.1/blob/master/15032573_1180392142040171_621552769_n.png)
+
 11. Ejecutamos la sentencia para levantar nuestro servidor
 
      `python manage.py runserver`
+
      ![](https://github.com/JessicaMinga/Academia-3.1/blob/master/15033550_1180392198706832_1612918762_n.png)
+
     En el navegador agregamos `/admin`  como se muestra a continuación 
     http://127.0.0.1:8000/admin) corremos la aplicación 
 
@@ -195,4 +199,6 @@ DATABASES = {
 Y procedemos a modificar en models.py de la aplicación, agregando un def para presentar los valores que se encuentras dentro de cada base de datos así:
 
     ![](https://github.com/JessicaMinga/Academia-3.1/blob/master/Captura%20de%20pantalla%20de%202016-11-13%2022-03-10.png)
+
+***
 
