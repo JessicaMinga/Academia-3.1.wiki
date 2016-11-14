@@ -82,7 +82,9 @@ ___
    Nos dirigimos dentro del proyecto creado en entorno1 y configuramos toda la base 
    cambiando en el settings.py con los siguientes datos(De acuerdo a la base a datos creados anteriormente) :
      ![](https://github.com/JessicaMinga/Academia-3.1/blob/master/15049673_1180392205373498_1096795980_n.png)   
+
 DATABASES = {
+
     'default': {
 
         'ENGINE': 'django.db.backends.postgresql_psycopg2',
@@ -99,6 +101,7 @@ DATABASES = {
 
     }
 }
+
 6. Luego para generar el modelo de la base de datos usamos la siguiente sentencia:
    
       `python manage.py inspectdb > mimodelo.py` (donde mimodelo.py sera un nombre asignado)
