@@ -145,6 +145,10 @@ DATABASES = {
 8. Actualizamos los cambios realizados con:
    
     ` python manage.py migrate`
+    
+    El  makemigrations Es responsable para el envasado de seguridad de los cambios en el modelo 
+    de migración en archivos individuales - análogas a la cometa - y migratees responsable de 
+    aplicar aquellos a su base de datos.
 
 9. python manage.py shell (se puede hacer ya las pruebas en el shell) (opcional)
 
