@@ -48,12 +48,15 @@ ___
      `sudo -i -u postgres` 
      `psql`
 
+![](https://github.com/JessicaMinga/Academia-3.1/blob/master/15050121_1180392135373505_1488604987_n.png)
+
 2. Creamos una base de datos con nuestro usuario (en caso de no tener se lo 
    puede crear con la primera sentencia)
 
     `create user jcminga password='contraseña';`
 
     `psql -h localhost -U jcminga transporte_ec;`  creamos la base transporte_ec  
+
 
 3. Salimos de postgres con `\q` y con `exit` y con el uso de `cd /dieccion` se debe 
   ingresar a la dirección donde esta el archivo sql e importar la base sql con la
