@@ -78,17 +78,25 @@ ___
      `django-admin.py startproject transito_ec`   (creamos proyecto en DJango) 
        
       ![](https://github.com/JessicaMinga/Academia-3.1/blob/master/15086428_1180392182040167_223900109_n.png)
+
    Nos dirigimos dentro del proyecto creado en entorno1 y configuramos toda la base 
    cambiando en el settings.py con los siguientes datos(De acuerdo a la base a datos creados anteriormente) :
      ![](https://github.com/JessicaMinga/Academia-3.1/blob/master/15049673_1180392205373498_1096795980_n.png)   
 DATABASES = {
     'default': {
+
         'ENGINE': 'django.db.backends.postgresql_psycopg2',
+
         'NAME': 'transitos_ec',
+
 	'USER':'jcminga',
+
 	'PASSWORD':'yekita19958',
+
 	'HOST':'127.0.0.1',
+
 	'PORT':'5432',
+
     }
 }
 6. Luego para generar el modelo de la base de datos usamos la siguiente sentencia:
