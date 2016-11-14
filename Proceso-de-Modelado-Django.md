@@ -156,5 +156,3 @@ Y procedemos a modificar en models.py de la aplicación, agregando un def para p
 
     ![](https://github.com/JessicaMinga/Academia-3.1/blob/master/Captura%20de%20pantalla%20de%202016-11-13%2022-03-10.png)
 
-***
-
