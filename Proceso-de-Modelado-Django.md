@@ -27,13 +27,13 @@ ___
 
        `sudo pip install virtualenv`
         
-        Tanto easy_install y PIP son los gestores de paquetes de Python, 
-        que hacen que sea mucho más fácil de instalar y actualizar los 
-        paquetes de Python (y dependencias de paquetes)
+    Tanto easy_install y PIP son los gestores de paquetes de Python, 
+    que hacen que sea mucho más fácil de instalar y actualizar los 
+    paquetes de Python (y dependencias de paquetes)
        
-        Creación de un entorno virtual, donde direccionCarpeta representa la carpeta
-        en la que se creara el entorno, y nombreEntorno representa el nombre que se 
-        le da al entorno a crear.
+    Creación de un entorno virtual, donde direccionCarpeta representa la carpeta
+    en la que se creara el entorno, y nombreEntorno representa el nombre que se 
+    le da al entorno a crear.
            
          `virtualenv /direccionCarpeta/nombreEntorno`
 
@@ -59,30 +59,40 @@ ___
 
     `create user jcminga password='contraseña';`
 
-    `psql -h localhost -U jcminga transporte_ec;`  creamos la base transporte_ec  
+   A continuación se creara la base transporte_ec con la sentenca siguiente
+
+    `psql -h localhost -U jcminga transporte_ec;`  
+
+      Ejecucion de la sentencia
 
      ![](https://github.com/JessicaMinga/Academia-3.1/blob/master/15050337_1180392155373503_1868009465_n.png)
-3. Salimos de postgres con `\q` y con `exit` y con el uso de `cd /dieccion` se debe 
+
+3. Salimos de postgres con `\q` y con `exit` y con el uso de `cd /direccion` se debe 
   ingresar a la dirección donde esta el archivo sql e importar la base sql con la
   siguiente sentencia:
 
-     `psql -U jcminga -W -h localhost transito_ec<base-respaldo.sql`   
+   `psql -U jcminga -W -h localhost transito_ec<base-respaldo.sql`   
 
      respaldo.sql tiene datos que copiaremos a nuestra base anteriormente creada
+
+     ![](https://github.com/JessicaMinga/Academia-3.1/blob/master/Captura%20de%20pantalla%20de%202016-11-11%2009-00-55.png)
 
 4. Luego ingresamos a un entorno ya antes creado, con la siguiente sentencia:
 
      `source /home/jessica/MisEntornos/entorno1/bin/activate`
    
-     ![](https://github.com/JessicaMinga/Academia-3.1/blob/master/Captura%20de%20pantalla%20de%202016-11-11%2009-00-55.png)
+     ![](https://github.com/JessicaMinga/Academia-3.1/blob/master/activarentorno.PNG)
 
 5. Activado el entorno nos dirigimos a la dirección donde se va a crear el proyecto
   y ejecutamos la siguiente sentencia:
-       ![](https://github.com/JessicaMinga/Academia-3.1/blob/master/15050454_1180392145373504_1093058603_n.png)
-
+       
      `django-admin.py startproject transito_ec`   (creamos proyecto en DJango) 
        
       ![](https://github.com/JessicaMinga/Academia-3.1/blob/master/15086428_1180392182040167_223900109_n.png)
+    
+   Con lo que se creara lo siguiente:
+      
+      ![](https://github.com/JessicaMinga/Academia-3.1/blob/master/proyectocarpeta.PNG)
 
    Nos dirigimos dentro del proyecto creado en entorno1 y configuramos toda la base 
    cambiando en el settings.py con los siguientes datos(De acuerdo a la base a datos creados anteriormente) :
@@ -99,7 +109,7 @@ DATABASES = {
 
 	'USER':'jcminga',
 
-	'PASSWORD':'yekita19958',
+	'PASSWORD':'**********',
 
 	'HOST':'127.0.0.1',
 
@@ -112,7 +122,11 @@ DATABASES = {
    
       `python manage.py inspectdb > mimodelo.py` (donde mimodelo.py sera un nombre asignado)
 
-      ![](https://github.com/JessicaMinga/Academia-3.1/blob/master/15034194_1178521392227246_1568573337_o.png)
+      ![](https://github.com/JessicaMinga/Academia-3.1/blob/master/inspect.png)
+
+   Resultado de ejecutar el comando mensionado:
+  
+      ![](https://github.com/JessicaMinga/Academia-3.1/blob/master/mimodelo.PNG)
 
       El inspectdb es una herramienta de Django que permite generar el código 
       del modelo leyendo el diseño de las tablas de la base de datos.
@@ -121,15 +135,18 @@ DATABASES = {
 
       `python manage.py migrate`
        
+       ![](https://github.com/JessicaMinga/Academia-3.1/blob/master/15086901_1180392188706833_2011718140_n.png)
        El migrate es el encargado de aplicar las migraciones.
 
 8. Continuamos creando la aplicación con la siguiente sentencia.
 
       `python manage.py startapp autos`   aplicación con el nombre autos
+       
 
       ![](https://github.com/JessicaMinga/Academia-3.1/blob/master/15032594_1180392175373501_329853909_n.png)
 
 9. Crear el modelado de la nueva aplicación (para ello copiamos las sentencias de mimodelo.py del proyecto a models.py de la aplicación sin las lineas del from.
+
       ![](https://github.com/JessicaMinga/Academia-3.1/blob/master/Captura%20de%20pantalla%20de%202016-11-13%2021-55-34.png)
 
 6. Luego procedemos a agregar el nombre de la app en el settings.py  del poryecto en la parte de INSTALLED_APPS = ( ponemos nombre de nuestra aplicación 'autos' 
